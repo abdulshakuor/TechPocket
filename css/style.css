@@ -1,0 +1,535 @@
+/********** Common CSS Starts **********/
+html,
+body {
+  font-family:'Times New Roman', Times, serif; 
+  font-size: 20px;
+  color: #242424;
+  font-weight: 400;
+ max-width: 1300px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  font-size: 10px;
+  -webkit-tap-highlight-color: transparent
+  
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  outline: 0;
+
+
+}
+
+.container {
+  width: 1150px;
+  margin: 0px auto;
+  display: table;
+  font-size: 20px;
+}
+
+.width-100 {
+  width: 100%;
+  float: right;
+ 
+}
+/* قم با اضافة مستخدمين */
+.width-100 .head1mr{
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* تنسيق الصوره الذي في الواجه */
+.wimg100 {
+  width: 100%;
+  height: 50%;
+
+}
+/* التسوق في الوطن العربي */
+.width-100 .head1p1{
+  font-size: 18px;
+  font-family:Arial, Helvetica, sans-serif ;
+  padding-right:  66px; 
+}
+
+.width-50 {
+  width: 50%;
+  float: right;
+ 
+
+}
+
+
+
+
+.width-25 {
+  width: 25%;
+  float: right;
+}
+
+.width-75 {
+  width: 75%;
+  float: right;
+}
+
+.width-80 {
+  width: 80%;
+  float: right;
+}
+
+.width-60 {
+  width: 60%;
+  float: right;
+}
+
+.width-40 {
+  width: 40%;
+  float: right;
+}
+
+.width-33 {
+  width: 33%;
+  float: right;
+}
+
+.width-30 {
+  width: 30%;
+  float: right;
+ 
+}
+/* تنسيق نص تسجيل الدخول */
+.width-30 .fa30 {
+  font-size: 18px;
+  font-family:Arial, Helvetica, sans-serif ;
+}
+/* تنسيق نص تنزيل التطبيق */
+.width-100 .fa40 {
+  font-size: 18px;
+  font-family:Arial, Helvetica, sans-serif ;
+}
+/* تنسيق نص عربه التسوق */
+.width-30 .mm{
+  margin-top: auto;
+  float: left;
+  font-size: 15px;
+  font-family:'Times New Roman', Times, serif ;}
+  
+.width-20 {
+  width: 20%;
+  float: right;
+}
+
+.main-section {
+  width: 100%;
+  float: right;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.main-menu a:hover {
+  color: #266d6b;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+ 
+  
+ 
+}
+ 
+.bg-grey {
+  background: #f0f3fa;
+}
+
+.heading-section {
+  font-size: 25px;
+  text-align: center;
+}
+
+.heading-section span {
+  color: #787eff;
+}
+
+.subhead-section {
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/********** Common CSS Ends **********/
+/********** Top Header CSS Code Starts  **********/
+/* حجم خلفيه النص الذي فوق */
+.top-header {
+ background-color: #266d6b;
+  padding: 10 0px;
+  border-bottom: 1px solid #3131315e;
+  
+}
+
+.head1p1 {
+  font-size: 12px;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+}
+/* ازاله النقاط الذي جوار النص */
+.head1ul {
+  list-style: none;
+  float: right;
+}
+
+.head1ul li {
+  float: right;
+  padding-left: 10px;
+}
+/* تنسيق النص الذي جوار التلفون */
+.head1ul li a {
+  font-size: 12px;
+  color: #ffffff;
+  font-family:Arial, Helvetica, sans-serif;
+  text-decoration: none;
+}
+/* تلوين ايقونه التلفون الذي جواره */
+.head1ul li i {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+/********** Top Header CSS Code Ends  **********/
+/**********  Logo and Search Panel CSS Code Starts  **********/
+/* حجم خلفيه البحث */
+.search-panel {
+  background: #266d6b;
+  padding: 12px 0px;
+  
+ 
+}
+/* تنسيق تكست البحث */
+.search-textbox {
+  padding-right:16px;
+  
+  height: 40px;
+  width: 80%;
+  border: 1px solid #fff;
+  float: left;
+}
+/* تنسيق ايقونه البحث */
+.search-button {
+  height: 42px;
+  width: 55px;
+  
+  border: none;
+  background: white;
+  float: left;
+  
+}
+/* لون دايره البحث */
+.search-button i {
+  color: #f13f31;
+}
+/* يلغي نقات تسجيل دخول والخروج */
+.cart-sect {
+  list-style: none;
+  float: right;
+  margin-top: 8px;
+}
+
+.cart-sect li {
+  float: left;
+  padding: 0px 6px;
+}
+/* التحكم في نص تسجيل الدخول والخروج */
+.cart-sect li a {
+  font-size: 14px;
+  color: #ffffff;
+  font-family:Arial, Helvetica, sans-serif;
+  text-decoration: none;
+}
+/* يلون لك سله التسوق */
+.cart-sect li i {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/**********  Logo and Search Panel CSS Code Ends  **********/
+/**********  Main Menu CSS Code Starts  **********/
+.main-menu {
+  list-style: none;
+  float: right;
+  padding-right: 25px;
+  font-size: 18px;
+  font-family: 'Times New Roman', Times, serif;
+ 
+}
+/* القايمه الريسيه */
+.main-menu a {
+  font-weight: 500;
+  color: #2b304a;
+  font-size: 17px;
+  font-family: 'Courier New', Courier, monospace;
+  text-decoration: none;
+}
+/* يخلي لك النص جمب بعض */
+.main-menu li {
+  float: left;
+  padding: 12px 20px;
+
+}
+
+/**********  Main Menu CSS Code Ends  **********/
+
+/**********  Product-Section CSS Code Starts  **********/
+/*  */
+.product-section {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-bottom: 20px;
+}
+
+.product-img {
+  width: 100%;
+  height: 250px;
+}
+/* توسيط الصور */
+.product-img-center {
+  text-align: center;
+}
+/* الحواف حق الصور */
+.product-border {
+  border: 1px solid #d1d1d1;
+  padding: 20px;
+}
+/* تصميم الخط الذي تحت الصور */
+.product-name a {
+  color: #232b33;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: 'Courier New', Courier, monospace sans-serif,
+    arial;
+}
+/* لون النجمات */
+.product-rating {
+  color: #FFC315;
+  font-size: 14px;
+  padding-top: 6px;
+}
+
+.product-rating span {
+  font-weight: 600;
+  color: #3c3b3b8c;
+  font-size: 12px;
+  font-family: 'Courier New', Courier, monospace sans-serif,
+    arial;
+}
+
+.product-discounted-price {
+  color: #333;
+  font-size: 18px;
+  letter-spacing: 0.1px;
+  font-weight: 600;
+  font-family: 'Courier New', Courier, monospace;
+}
+/* مسح السعر القديم */
+.product-original-price {
+  color: #6f6f6f;
+  text-decoration: line-through;
+  font-size: 14px;
+  font-family: 'Courier New', Courier, monospace;
+}
+/* تصميم الذي في %% */
+.product-discount {
+  border: 1px solid #ccc;
+  background: #fff;
+  display: inline-block;
+  font-size: 10px;
+  color: #999;
+  padding: 5px;
+  border-radius: 1px;
+  
+}
+
+.product-price {
+  margin-top: 15px;
+}
+.width-25 a:hover{
+ color: black;
+  font-size: 18px;
+  
+}
+.width-25 span:hover{
+  color: #266d6b;
+   font-size: 18px;
+   
+ }
+
+/**********   Product-Section CSS Code Ends  **********/
+/**********  Feature-Section CSS Code Starts  **********/
+/* ايقونات التوصيل */
+.featured-content i {
+  font-size: 30px;
+  padding: 7px 0 0 10px;
+  color:#266d6b;
+}
+/* نص ايقونات التوصيل */
+.featured-content h4 {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 5px;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.featured-content p {
+  font-size: 13px;
+  color: #333333;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.margin-top-8 {
+  margin-top: 8px;
+}
+
+.featured-border {
+  border: 1px solid #ebebeb;
+  width: 100%;
+  float: right;
+  padding: 15px 0px;
+}
+
+/**********   Feature-Section CSS Code Ends  **********/
+/**********  Footer-Section CSS Code Starts  **********/
+.footer {
+  background:#266d6b;
+  padding: 50px 0px;
+ 
+}
+/* حذف نقاط الروابط */
+.quicklink-menu {
+  list-style: none;
+  padding-left: 10px;
+}
+/* تصميم الذي في footer */
+.quicklink-menu li a {
+  color: #fff;
+  line-height: 2.5;
+  font-size: 15px;
+  text-decoration: none;
+  font-family:'Times New Roman', Times, serif;
+}
+/* خصيص مواقع التواصل */
+.social-media {
+  list-style: none;
+  margin-top: 10px;
+  margin-right: auto;
+}
+
+.social-media li a img {
+  width: 30px;
+  margin: auto;
+}
+
+.social-media li {
+  float: left;
+  padding: 0px 8px;
+}
+.social-media a img:hover{
+  color: #266d6b;
+}
+/* تصميم الذي براس الفوتر */
+.quicklink-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  font-family:'Times New Roman', Times, serif;
+  margin-bottom: 10px;
+}
+
+/* تصميم ايقونات اتصل بنا */
+.get-in-touch {
+  list-style: none;
+  padding-left: 10px;
+}
+
+.get-in-touch li i {
+  color: #ed372c;
+  font-size: 20px;
+}
+
+.get-in-touch li {
+  color: #fff;
+  line-height: 2.5;
+  font-size: 15px;
+  text-decoration: none;
+  font-family:'Times New Roman', Times, serif;
+}
+/* البريد الكتروني */
+.footer-e-mail {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  text-decoration: none;
+}
+/* الموقع الكتروني */
+.footer-website {
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  text-decoration: none;
+}
+
+.footer2-bacbor {
+  background:#266d6b;
+  padding: 10px 0px;
+  border-top: 1px solid #898989;
+}
+
+.footer2-content {
+  font-size: 14px;
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+.social-media a img{
+ background-color:  white;
+text-align: center;
+
+}
+/**********   Footer-Section CSS Code Ends  **********/
+/**********  Footer-bottom Section CSS Code Starts  **********/
+
+.footer2-bacbor {
+  background:#0d1515 ;
+  padding: 10px 0px;
+  border-top: 1px solid #898989;
+}
+
+.footer2-content {
+  font-size: 14px;
+  color: #fff;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+}
+
+/* @media (max-width: 1300px) {
+  * {
+    font-size: 85%;
+  }}
+  @media (max-width: 1175px) {
+    * {
+      font-size: 80%;
+    }
+  } */
+  
+  @media (max-width: 1000px) {
+    * {width: 100%;}
+      
+    }
+    
